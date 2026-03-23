@@ -33,7 +33,7 @@
     </div>
 
     <script>
-      const apiKey = "72f9194620729db8b4f0ae0213451426";
+      const apiKey = "";
       const searchBox = document.querySelector(".search input");
       const searchBtn = document.querySelector(".search button");
 
@@ -43,7 +43,7 @@
       async function checkWeathet(city) {
         const response = await fetch(apiUrl + city + `&appid=${apiKey}`);
 
-        var data = response.json();
+        var data = await response.json();
 
         console.log(data);
 
